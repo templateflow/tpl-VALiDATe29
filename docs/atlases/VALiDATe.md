@@ -54,7 +54,7 @@ them.
 
 - `tpl-VALiDATe29_atlas-VALiDATe_res-1_dseg.nii.gz`: the labels, on the 0.3 mm grid of the
   templates: the voxels of the authors' `VALiDATe3-labels.nii.gz` ("WM and GM label maps"), stored
-  as uint8.
+  as int16 without scaling.
 - `tpl-VALiDATe29_atlas-VALiDATe_dseg.tsv`: one row per line of the authors' list,
   `VALiDATe-labels.txt`, 87 rows, in BIDS columns since TemplateFlow 2.0: `index`, `name`,
   `abbreviation`, `tissue` (GM, WM or Other, the section of the authors' list) and `comment` (the

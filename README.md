@@ -91,7 +91,8 @@ FA, 2.3e-08 for MD), except where FA and MD are clipped to the range their defin
 authors' FA templates exceed 1 in 142 voxels (in vivo, up to 1.194) and in 1 voxel (ex vivo, 1.014),
 and their MD template is negative in 4 voxels (down to -3.6e-05), nearly all at the edge of the
 brain mask. Every image now carries NIfTI sform and qform codes 5 (template) instead of 4 (MNI152)
-(`scripts/set_xform_codes.py` for the mask and the labels, which keep their voxels).
+(`scripts/set_xform_codes.py` for the mask and the labels, which keep their voxels; the labels are
+stored as int16 without scaling instead of uint8, `scripts/set_storage.py`).
 
 The T1-weighted template has no data, now 0, in 85,130 voxels of the brain mask (7%): its 19 lowest
 slices (z = -18.6 to -13.2 mm) and parts of those up to z = -7.5 mm, which the paper does not
