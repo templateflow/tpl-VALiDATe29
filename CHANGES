@@ -1,3 +1,18 @@
+2.0.0 2026-12-09
+  - File names follow TemplateFlow 2.0 (BIDS 1.11.0): 9 files renamed. .renames.tsv
+    lists the former names, which the TemplateFlow client serves, with a warning,
+    until its version 27.0.
+  - template_description.json: Curators as "Family I"; Funding as a list; RRID with
+    its prefix; res blocks follow the file names and the image headers; BIDSVersion
+    1.11.0, TemplateFlowVersion 2.0.0.
+  - Licenses: License CC-BY-4.0 (was 'CC-BY'); LICENSE starts with its
+    SPDX-License-Identifier line.
+  - Atlases: tpl-VALiDATe29_atlases.tsv describes the atlases (each row generates its
+    atlas-<label>_description.json).
+  - template_description.json: Authors corrected.
+  - New files: README.md, docs/atlases/VALiDATe.md,
+    tpl-VALiDATe29_atlas-VALiDATe_dseg.json.
+
 ## Wed Dec  9 00:00:00 2026 - Images from the authors' files; label table
 The seven templates are written again from the authors' files (VALiDATe29.zip, release 1.2
 of their NITRC project https://www.nitrc.org/projects/validate29/, whose images are those of

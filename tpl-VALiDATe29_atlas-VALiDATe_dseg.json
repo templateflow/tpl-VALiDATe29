@@ -1,0 +1,13 @@
+{
+  "tissue": {
+    "Description": "The tissue of the label, as the atlas table gives it.",
+    "Levels": {
+      "GM": "gray matter",
+      "WM": "white matter",
+      "Other": "other"
+    }
+  },
+  "comment": {
+    "Description": "Remarks of the atlas authors about the label."
+  }
+}
