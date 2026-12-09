@@ -1,0 +1,10 @@
+old_path	new_path
+tpl-VALiDATe29_atlas-VALiDATe_dseg.nii.gz	tpl-VALiDATe29_atlas-VALiDATe_res-1_dseg.nii.gz
+tpl-VALiDATe29_desc-brain_FA.nii.gz	tpl-VALiDATe29_res-1_desc-brain_FA.nii.gz
+tpl-VALiDATe29_desc-brain_MD.nii.gz	tpl-VALiDATe29_res-1_desc-brain_MD.nii.gz
+tpl-VALiDATe29_desc-brain_PD.nii.gz	tpl-VALiDATe29_res-1_desc-brain_PD.nii.gz
+tpl-VALiDATe29_desc-brain_T1w.nii.gz	tpl-VALiDATe29_res-1_desc-brain_T1w.nii.gz
+tpl-VALiDATe29_desc-brain_T2w.nii.gz	tpl-VALiDATe29_res-1_desc-brain_T2starw.nii.gz
+tpl-VALiDATe29_desc-brain_mask.nii.gz	tpl-VALiDATe29_res-1_desc-brain_mask.nii.gz
+tpl-VALiDATe29_desc-exvivo_FA.nii.gz	tpl-VALiDATe29_res-1_desc-exvivo_FA.nii.gz
+tpl-VALiDATe29_desc-exvivo_T1w.nii.gz	tpl-VALiDATe29_res-1_desc-exvivo_T1w.nii.gz
