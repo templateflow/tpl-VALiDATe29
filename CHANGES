@@ -12,6 +12,9 @@
   - template_description.json: Authors corrected.
   - New files: README.md, docs/atlases/VALiDATe.md,
     tpl-VALiDATe29_atlas-VALiDATe_dseg.json.
+  - tpl-VALiDATe29_atlas-VALiDATe_res-1_dseg.nii.gz: stored as int16 without scaling instead
+    of uint8, as TemplateFlow 2.0 stores every segmentation (scripts/set_storage.py); the
+    labels are the same. README.md and docs/atlases/VALiDATe.md say so.
 
 ## Wed Dec  9 00:00:00 2026 - Images from the authors' files; label table
 The seven templates are written again from the authors' files (VALiDATe29.zip, release 1.2
